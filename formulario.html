@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloomy - Suscripción</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* FONDO GENERAL */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(135deg, #6ec6ff, #b3e5fc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* TARJETA */
+.form-card{
+    width:100%;
+    max-width:420px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+    text-align:center;
+    animation:fadeIn .5s ease;
+}
+
+/* TITULOS */
+h1{
+    margin-bottom:5px;
+    color:#2b6cb0;
+}
+
+.plan{
+    color:#555;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* INPUTS */
+.input-group{
+    text-align:left;
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#6ec6ff;
+}
+
+/* BOTÓN */
+.btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:20px;
+    background:#2b6cb0;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1e4e8c;
+    transform:scale(1.03);
+}
+
+/* VOLVER */
+.back{
+    display:block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#2b6cb0;
+    font-size:14px;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="form-card">
+
+    <h1>Suscripción</h1>
+    <p class="plan" id="planElegido"></p>
+
+    <form id="formSuscripcion">
+
+        <div class="input-group">
+            <input type="text" placeholder="Nombre completo" required>
+        </div>
+
+        <div class="input-group">
+            <input type="email" placeholder="Correo electrónico" required>
+        </div>
+
+        <div class="input-group">
+            <input type="text" placeholder="Número de tarjeta" required>
+        </div>
+
+        <div class="input-group">
+            <input type="text" placeholder="Fecha de expiración (MM/AA)" required>
+        </div>
+
+        <div class="input-group">
+            <input type="text" placeholder="CVV" required>
+        </div>
+
+        <button type="submit" class="btn">Confirmar Suscripción</button>
+
+    </form>
+
+    <a href="index.html" class="back">← Volver</a>
+
+</div>
+
+<script>
+
+/* CAPTURAR PLAN DESDE LA URL */
+const params = new URLSearchParams(window.location.search);
+const plan = params.get("plan");
+
+const textoPlan = {
+    basico: "Plan Básico - $5/mes",
+    pro: "Plan Pro - $50/año",
+    vip: "Plan VIP - $90/2 años"
+};
+
+document.getElementById("planElegido").textContent =
+    textoPlan[plan] || "Selecciona tu plan";
+
+/* ENVÍO */
+document.getElementById("formSuscripcion").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("✅ Suscripción completada con éxito");
+    window.location.href = "index.html";
+});
+
+</script>
+
+</body>
+</html>

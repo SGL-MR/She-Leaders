@@ -1,0 +1,570 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="IMG_8020.PNG">
+<title>Bloomy</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+
+<header class="navbar">
+ <a href="index.html"><span class="logo"><img src="Bloomy-Photoroom.png"></span></a>
+  <nav>
+ <a onclick="mostrar('inicio')">Inicio</a>
+    <a onclick="mostrar('nosotros')">Nosotros</a>
+    <a onclick="mostrar('servicios')">Servicios</a>
+    <a onclick="mostrar('suscripcion')">Suscripciones</a>
+    <a onclick="mostrar('cuenta')">Cuenta</a>
+  </nav>
+</header>
+<body>
+
+  
+
+<button class="login-btn" onclick="window.location.href='nose.html'">
+Registrate
+</button>
+
+
+
+<section id="inicio" class="section active hero">
+
+<h1>Transformando la Salud Mental Digital</h1>
+<p>Innovación, empatía y tecnología para tu bienestar emocional.</p>
+<br>
+
+   
+
+   <section class="hero-section"> 
+   
+    <div class="hero-card"> 
+      <img src="mision2.jpg" alt="Marketing" class="banner-img">
+        <div class="hero-overlay">
+            <h1>Descúbrete con nosotros</h1>
+            <p>Haz crecer tu marca con ideas que conectan.</p>
+            <a href="nose.html"><button>Conócete más</button></a>
+        </div>
+    </div>
+</section>
+
+
+<br><br>
+
+<button class="explore-btn" onclick="mostrar('servicios')">
+Explorar Servicios
+</button>
+
+<div class="ai-info">
+
+<h2>IA que te acompaña en todo momento</h2>
+
+<p class="ai-text">
+Nuestra inteligencia artificial está diseñada para brindarte apoyo emocional 24/7,
+analizar tu estado de ánimo y ofrecerte herramientas personalizadas para mejorar tu bienestar.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Chat inteligente</h3>
+<p>Habla en cualquier momento y recibe orientación emocional.</p>
+</div>
+
+<div class="card">
+<h3>Seguimiento emocional</h3>
+<p>Identifica patrones en tu estado de ánimo.</p>
+</div>
+
+<div class="card">
+<h3>Recomendaciones</h3>
+<p>Ejercicios personalizados para reducir estrés y ansiedad.</p>
+</div>
+</div>
+</div>
+<br>
+<section class="stats-section">
+
+  <h2>El lado invisible de la salud mental</h2>
+  <p class="subtitle">Datos que nos ayudan a entendernos un poquito mejor.</p>
+
+  <div class="stats-grid">
+
+    <div class="stat-card">
+      <h3>1 de cada 5</h3>
+      <p>jóvenes experimenta ansiedad o depresión.</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>60%</h3>
+      <p>no busca ayuda por miedo o vergüenza.</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>70%</h3>
+      <p>no sabe cómo expresar lo que siente.</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>+50%</h3>
+      <p>ha sentido estrés constante en el último año.</p>
+    </div>
+</section>
+
+<section class="reviews-section">
+
+  <h2>Lo que dicen nuestros usuarios</h2>
+
+  <div class="reviews-grid">
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Bloomy me ayudó a entender mis emociones cuando más lo necesitaba."</p>
+      <h4>Ana Pérez</h4>
+      <span>17 años · Estudiante de secundaria</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"El chat me hace sentir acompañado incluso en momentos difíciles."</p>
+      <h4>Luis Rodríguez</h4>
+      <span>20 años · Estudiante universitario</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Una herramienta increíble para reducir el estrés del día a día."</p>
+      <h4>María Gómez</h4>
+      <span>18 años · Estudiante universitaria</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Nunca pensé que una app pudiera ayudarme tanto emocionalmente."</p>
+      <h4>Carlos Martínez</h4>
+      <span>16 años · Estudiante de secundaria</span>
+    </div>
+
+
+
+  </div>
+
+</section>
+
+<section id="apoyo" class="apoyo">
+
+  <h2>Conoce Tu Red de Apoyo</h2>
+  <p>Aquí encontrarás manos amigas y profesionales listas para abrazar tu proceso y caminar a tu lado.</p>
+
+ <section class="psicologos">
+
+  <div class="psico-container">
+
+    <!-- PSICO 1 -->
+    <div class="psico-card">
+      <img src="doc 2.jpg" class="psico-img">
+      <h3>Dra. Laura Méndez</h3>
+      <p>Psicóloga clínica</p>
+
+      <button class="btn-conocer" onclick="abrirModal(
+        'Dra. Laura Méndez',
+        'doc 2.jpg',
+        'Psicóloga clínica egresada de UNIBE, con maestría en la Universidad Complutense de Madrid. Se especializa en ansiedad y manejo del estrés en jóvenes, utilizando un enfoque práctico y cercano que ayuda a desarrollar herramientas emocionales para el día a día.   Contacto:+1-849-321-5588'
+      )">Conocer</button>
+    </div>
+
+    <!-- PSICO 2 -->
+    <div class="psico-card">
+      <img src="doc3.jpg" class="psico-img">
+      <h3>Dra. Ana López</h3>
+      <p>Psicología emocional</p>
+
+      <button class="btn-conocer" onclick="abrirModal(
+        'Dra. Ana López',
+        'doc3.jpg',
+        'Graduada de la Universidad Nacional Pedro Henríquez Ureña, con maestría en la Universidad de Valencia. Se enfoca en autoestima y crecimiento personal, acompañando a jóvenes en su proceso de autoconocimiento y desarrollo emocional.   Contacto:+1-829-6412-2307'
+      )">Conocer</button>
+    </div>
+
+    <!-- PSICO 3 -->
+    <div class="psico-card">
+      <img src="doctora.jpg" class="psico-img">
+      <h3>Dra. Camila Ruiz</h3>
+      <p>Psicología juvenil</p>
+
+      <button class="btn-conocer" onclick="abrirModal(
+        'Dra. Camila Ruiz',
+        'doctora.jpg',
+        'Licenciada en Psicología por la Pontificia Universidad Católica Madre y Maestra, con formación en psicología juvenil en la Universidad de Barcelona. Trabaja con adolescentes en temas de autoestima, emociones y toma de decisiones en entornos académicos.   Contacto: +1-829-657-9807'
+      )">Conocer</button>
+    </div>
+
+    <!-- PSICO 4 -->
+    <div class="psico-card">
+      <img src="Confident Asian female physician wor.jpg" class="psico-img">
+      <h3>Dra. Sofia Pérez</h3>
+      <p>Bienestar emocional</p>
+
+      <button class="btn-conocer" onclick="abrirModal(
+        'Dra. Sofia Pérez',
+        'Confident Asian female physician wor.jpg',
+        'Psicóloga egresada de la Universidad Autónoma de Santo Domingo, especializada en mindfulness en la Universidad de Chile. Ayuda a manejar el estrés y mejorar el bienestar emocional mediante técnicas de respiración y atención plena.   Contacto: +1-849-317-2709'
+      )">Conocer</button>
+      
+    </div>
+
+  </div>
+
+</section>
+</section>
+
+<section class="why-section">
+    <div class="why-header">
+        <div>
+            <h2>Por qué <span>elegirnos?</span></h2>
+            <p>
+               Elegirnos es darte la oportunidad de empezar a sentirte mejor en un espacio que 
+               realmente te entiende. No solo buscamos ayudarte, sino acompañarte en cada paso de tu proceso, 
+               con cercanía, empatía y herramientas que se adaptan a tu vida real.
+            </p>
+        </div>
+
+       <a href="nose.html"><button class="join-btn">Entra ya!</button></a> 
+    </div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <div class="icon">
+                <img src="corazon-anatomico.png" alt="icono">
+            </div>
+            <h3>Enfoque humano y cercano</h3>
+            <p>
+               Aquí no eres un número. Escuchamos, entendemos y conectamos contigo desde la empatía, 
+               creando un espacio donde te sientas segura y acompañada.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <img src="sonreir.png" alt="icono">
+            </div>
+            <h3>Herramientas prácticas para tu día a día</h3>
+            <p>
+              Te ofrecemos recursos simples pero efectivos que puedes aplicar en tu rutina,
+               para que cuidar tu salud mental no sea complicado.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <img src="control-de-acceso.png" alt="icono">
+            </div>
+            <h3>Espacio seguro y sin juicios</h3>
+            <p>
+            Puedes ser tú misma sin miedo. Promovemos 
+            un ambiente donde tus emociones son válidas y respetadas en todo momento.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <img src="usuarios.png" alt="icono">
+            </div>
+            <h3>Hecho por personas que realmente se preocupan</h3>
+            <p>
+           Somos un equipo comprometido con tu bienestar, que creó esta plataforma pensando en lo que realmente necesitas para sentirte mejor.
+            </p>
+        </div>
+    </div>
+</section>
+
+  </div>
+
+</section>
+
+<section id="nosotros" class="section">
+
+  <div class="grid-apple">
+
+    <div class="box" style="background-image:url('ejercicio.jpg')">
+      <div class="overlay">
+        <h2>Misión</h2>
+        <p>Acompañar a las personas en su bienestar emocional, brindándoles herramientas accesibles, seguras y humanas que les permitan entenderse, crecer y sentirse mejor consigo mismas. 
+          Queremos que cada usuario encuentre en este espacio un apoyo real en su día a día.</p>
+      </div>
+    </div>
+    <div class="box dark" style="background-image:url('principal\ 1.jpg')">
+      <div class="overlay">
+        <h2>Visión</h2>
+        <p>Ser una plataforma que transforme la manera en que vivimos la salud mental, creando una comunidad donde hablar de emociones sea natural, sin miedo ni prejuicios. Aspiramos a impactar vidas, 
+        promoviendo el autocuidado y el equilibrio emocional en cada etapa.</p>
+      </div>
+    </div>
+
+    <div class="box dark" style="background-image:url('valores.jpg')">
+      <div class="overlay">
+        <h2>Valores</h2>
+        <p>Creemos en la empatía como base de toda conexión, en la autenticidad como forma de sanar y en el respeto hacia cada proceso individual. Promovemos un espacio seguro, 
+          inclusivo y libre de juicios donde cada persona pueda ser ella misma.</p>
+      </div>
+    </div>
+
+    <div class="box" style="background-image:url('somos.jpg')">
+      <div class="overlay">
+        <h2>Quiénes somos</h2>
+        <p>Somos un grupo de cinco chicas apasionadas por el bienestar y el impacto social, comprometidas con crear un espacio donde la salud mental sea prioridad. Nos une el deseo de ayudar, de escuchar 
+          y de construir una comunidad donde cada persona se sienta acompañada y comprendida.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section id="servicios" class="section">
+
+  <h2>Nuestros Servicios</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+   <img src="autismo.png" alt="icon">
+      <h3>Terapia Online</h3>
+      <p>Conecta con profesionales y recibe apoyo emocional desde cualquier lugar.</p>
+    </div>
+
+    <div class="service-card">
+     <img src="cerebro1.png" alt="icon">
+      <h3>Chat Inteligente</h3>
+      <p>Habla con nuestra IA disponible 24/7 para orientación emocional.</p>
+    </div>
+
+    <div class="service-card">
+   <img src="usuario.png" alt="icon">
+      <h3>Seguimiento Emocional</h3>
+      <p>Analiza tu estado de ánimo y descubre patrones en tu bienestar.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="cerebro.png" alt="icon">
+      <h3>Mindfulness</h3>
+      <p>Ejercicios guiados para reducir estrés y mejorar tu salud mental.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="suscripcion" class="section">
+
+  <h2 class="title">Planes de Suscripción</h2>
+  <p class="subtitle">Elige el plan ideal para ti</p>
+
+  <div class="plans">
+
+    <!-- PLAN 1 -->
+    <div class="plan">
+      <span class="tag">BÁSICO</span>
+      <h3 class="price">$5<span>/mes</span></h3>
+      <p class="desc">Ideal para comenzar</p>
+
+   <button onclick="seleccionarPlan('Básico')">Elegir</button>
+
+      <ul>
+        <li>Sin anuncios</li>
+        <li>Chat con psicólogos</li>
+        <li>Personalización básica</li>
+        <li>Biblioteca de recursos</li>
+      </ul>
+    </div>
+
+    <!-- PLAN DESTACADO -->
+    <div class="plan featured">
+      <span class="tag">PRO</span>
+      <h3 class="price">$50<span>/año</span></h3>
+      <p class="desc">Perfecto para crecimiento</p>
+
+<button onclick="seleccionarPlan('Pro')">Elegir</button>
+
+
+      <ul>
+        <li>Todo del plan básico</li>
+        <li>Descuento anual</li>
+        <li>Contacto con clínicas</li>
+        <li>Reportes avanzados</li>
+      </ul>
+    </div>
+
+    <!-- PLAN 3 -->
+    <div class="plan">
+      <span class="tag">VIP</span>
+      <h3 class="price">$90<span>/2 años</span></h3>
+      <p class="desc">Experiencia completa</p>
+
+<button onclick="seleccionarPlan('VIP')">Elegir</button>
+      <ul>
+        <li>Todo del plan anual</li>
+        <li>Atención prioritaria</li>
+        <li>Sesiones incluidas</li>
+        <li>Eventos exclusivos</li>
+      </ul>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section id="cuenta" class="section">
+
+  <h2>Dashboard del Usuario</h2>
+
+  <div class="dashboard-grid">
+
+    <div class="dash-card">
+      <img src="salud-mental.png" alt="icon">
+      <h3>Sesiones</h3>
+      <p>18 completadas.</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Has completado 18 sesiones. Esto demuestra constancia en tu proceso emocional.</p>
+      </div>
+    </div>
+
+    <div class="dash-card">
+      <img src="encuesta (1).png" alt="icon">
+      <h3>Nivel emocional</h3>
+      <p>Alto ⭐⭐⭐⭐</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Tu nivel emocional es alto. Mantén hábitos positivos como journaling o caminar.</p>
+      </div>
+    </div>
+
+    <div class="dash-card">
+      <img src="telefono.png" alt="icon">
+      <h3>Próxima sesión</h3>
+      <p>3 Marzo - 4:00PM</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Tu próxima sesión es el 3 de marzo a las 4:00 PM. Prepárate con calma.</p>
+      </div>
+    </div>
+
+    <div class="dash-card">
+      <img src="cerebro.png" alt="icon">
+      <h3>Recomendación IA</h3>
+      <p>Respiración guiada 5 min.</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Inhala 4 segundos, mantén 4 y exhala 6. Repite durante 5 minutos.</p>
+      </div>
+    </div>
+
+    <div class="dash-card">
+      <img src="estadistica.png" alt="icon">
+      <h3>Estadísticas</h3>
+      <p>Tu progreso emocional va en mejora constante.</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Tu progreso ha mejorado un 35% este mes. ¡Sigue así!</p>
+      </div>
+    </div>
+
+    <div class="dash-card">
+      <img src="libro-de-ciencias.png" alt="icon">
+      <h3>Bloomyteca</h3>
+      <p>Recomendación de libros basadas en ti.</p>
+      <button onclick="toggleCard(this)" class="btn">Ver más</button>
+
+      <div class="extra-info">
+        <p>Te recomendamos: Hábitos Atómicos, Inteligencia Emocional.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<a href="chat.html" class="ai-button" title="Abrir chat Bloomy">
+    ☁️
+</a>
+
+</div>
+
+<script src="script.js"></script>
+<div id="chat-container" class="chat-fullscreen">
+
+
+</div>
+</div>
+  <footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>Bloomy</h3>
+      <p>Transformando la salud mental digital con tecnología y empatía.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Enlaces</h4>
+      <a onclick="mostrar('inicio')">Inicio</a>
+      <a onclick="mostrar('servicios')">Servicios</a>
+      <a onclick="mostrar('nosotros')">Nosotros</a>
+      <a onclick="mostrar('suscripcion')">Suscripciones</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <p><i class="fa-solid fa-envelope"></i> contacto@bloomy.com</p>
+      <p><i class="fa-solid fa-phone"></i> +1 809-000-0000</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Síguenos</h4>
+      <div class="socials">
+  <i class="fa-brands fa-instagram"><img src="instagram.png" alt=""></i>
+        <i class="fa-brands fa-facebook"><img src="linkedin.png" alt=""></i>
+        <i class="fa-brands fa-twitter"><img src="logotipos.png" alt=""></i>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Bloomy | Todos los derechos reservados
+  </div>
+
+</footer>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+
+    <img id="modal-img">
+
+    <h2 id="modal-nombre"></h2>
+
+    <p id="modal-info"></p>
+
+  </div>
+</div>
+</body>
+</html>

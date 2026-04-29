@@ -1,0 +1,71 @@
+.hero-apple {
+  height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #0a2540,
+    #1e3a8a,
+    #3b82f6
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* EFECTO DE LUZ SUAVE tipo Apple */
+.hero-apple::after {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent);
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  filter: blur(80px);
+}
+
+/* TEXTO */
+.hero-text {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 80px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 26px;
+  margin-top: 10px;
+  opacity: 0.85;
+}
+
+/* BOTONES */
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.btn-primary {
+  background: #0071e3;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 25px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid white;
+  padding: 12px 26px;
+  border-radius: 25px;
+  color: white;
+  margin: 5px;
+  cursor: pointer;
+}

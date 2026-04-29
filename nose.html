@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloomy Registro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+ background:linear-gradient(to right,#4b7de9,#60a5fa);
+
+  --blue2:#bae6fd;
+  --deep:#4facfe;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Quicksand',sans-serif;
+}
+
+body{
+  background:linear-gradient(var(--blue1),var(--blue2));
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* CARD */
+.app-card{
+  width:90%;
+  max-width:400px;
+  background:white;
+  border-radius:30px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+/* STEPS */
+.step{ display:none; }
+.step.active{ display:block; }
+
+/* INPUTS */
+input{
+  width:100%;
+  padding:15px;
+  margin:10px 0;
+  border-radius:12px;
+  border:1px solid #ddd;
+  outline:none;
+}
+
+/* BOTÓN */
+.btn{
+  width:100%;
+  padding:15px;
+  background:var(--deep);
+  color:white;
+  border:none;
+  border-radius:15px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn:hover{
+  opacity:.9;
+}
+
+h2{
+  margin-bottom:15px;
+}
+
+p{
+  margin-bottom:20px;
+  color:#555;
+}
+
+.link{
+  margin-top:10px;
+  display:block;
+  cursor:pointer;
+  color:var(--deep);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app-card">
+
+  <!-- STEP 1 -->
+  <div id="step1" class="step active">
+    <h2>¡Bienvenido! </h2>
+    <p>Acerquémonos a la salud mental desde el corazón</p>
+
+    <button class="btn" onclick="goStep(2)">Comenzar</button>
+  </div>
+
+  <!-- STEP 2 (LOGIN) -->
+  <div id="step2" class="step">
+
+    <h2>Iniciar sesión</h2>
+    <p>Ingresa tus datos</p>
+
+    <form id="loginForm">
+
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+
+      <input type="password" id="password" placeholder="Contraseña" required>
+
+      <button type="submit" class="btn">Siguiente</button>
+
+    </form>
+
+    <span class="link" onclick="goStep(1)">← Volver</span>
+
+  </div>
+
+  <!-- STEP 3 -->
+  <div id="step3" class="step">
+
+    <h2>Tu perfil</h2>
+    <p>Cuéntanos de ti</p>
+
+    <input type="text" id="nombre" placeholder="Tu nombre">
+
+   <a href="index.html"> <button class="btn" onclick="finalizar()">Finalizar</button></a>
+
+  </div>
+
+</div>
+
+<script>
+
+// CAMBIAR DE STEP
+function goStep(n){
+  document.querySelectorAll(".step").forEach(s => s.classList.remove("active"));
+  document.getElementById("step"+n).classList.add("active");
+}
+
+// VALIDACIÓN LOGIN
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  if(!email || !password){
+    alert("Completa todos los campos");
+    return;
+  }
+
+  if(!email.includes("@")){
+    alert("Correo inválido");
+    return;
+  }
+
+  if(password.length < 6){
+    alert("La contraseña debe tener mínimo 6 caracteres");
+    return;
+  }
+
+  // ✅ TODO BIEN
+  goStep(3);
+});
+
+// FINAL
+function finalizar(){
+  const nombre = document.getElementById("nombre").value;
+  alert("Bienvenido " + (nombre || "usuario") + " ☁️💙");
+}
+
+</script>
+
+</body>
+</html>
